@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - CK Tea</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo">CK Tea</a>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Trang Chủ</a></li>
+                    <li><a href="about.html" class="nav-link">Giới Thiệu</a></li>
+                    <li><a href="category.html" class="nav-link">Sản Phẩm</a></li>
+                    <li><a href="contact.html" class="nav-link active">Liên Hệ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm trà..." class="search-input" id="searchInput">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <button class="cart-toggle" id="cartToggle">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Liên Hệ Với Chúng Tôi</h1>
+                <p>Chúng tôi luôn sẵn sàng lắng nghe ý kiến của bạn</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-form-wrapper">
+                        <h2>Gửi Thông Tin Cho Chúng Tôi</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Họ và Tên</label>
+                                <input type="text" id="name" name="name" required pattern="^[^0-9]+$" title="Họ và tên không được chứa ký tự số" placeholder="Nhập tên của bạn">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="Nhập email của bạn">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Điện Thoại (Tùy Chọn)</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại của bạn">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Chủ Đề</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Chủ đề liên hệ">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Nội Dung</label>
+                                <textarea id="message" name="message" rows="6" required required minlength="20" placeholder="Viết nội dung liên hệ của bạn (tối thiểu 20 ký tự)..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Gửi Thông Tin</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-wrapper">
+                        <h2>Thông Tin Liên Hệ</h2>
+                        
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Địa Chỉ</h3>
+                                <p>123 Đường Trà Sấy, Quận Ba Đình</p>
+                                <p>Hà Nội, Việt Nam</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Điện Thoại</h3>
+                                <p><a href="tel:+84123456789">0123 456 789</a></p>
+                                <p>Hotline: 8h - 22h (Thứ 2 - Chủ Nhật)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email</h3>
+                                <p><a href="mailto:hello@cktea.vn">hello@cktea.vn</a></p>
+                                <p>Phản hồi trong vòng 24 giờ</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Giờ Mở Cửa</h3>
+                                <p>Thứ 2 - Thứ 6: 8:00 - 18:00</p>
+                                <p>Thứ 7 - Chủ Nhật: 9:00 - 17:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Về CK Tea</h4>
+                    <p>Chuyên cung cấp trà sấy khô chất lượng cao, giữ trọn hương vị tự nhiên và dưỡng chất cho sức khỏe gia đình bạn.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Kết Nhanh</h4>
+                    <ul>
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="category.html">Sản Phẩm</a></li>
+                        <li><a href="about.html">Giới Thiệu</a></li>
+                        <li><a href="contact.html">Liên Hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Thông Tin Liên Hệ</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Hà Nội, Việt Nam</p>
+                    <p><i class="fas fa-phone"></i> 0123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> hello@cktea.vn</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Theo Dõi Chúng Tôi</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CK Tea. Bảo lưu mọi quyền.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Giỏ Hàng</h2>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Giỏ hàng trống</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Tổng cộng:</span>
+                <span id="cartTotal">0₫</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Thanh Toán</button>
+        </div>
+    </div>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

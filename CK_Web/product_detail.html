@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - CK Tea</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo">CK Tea</a>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Trang Chủ</a></li>
+                    <li><a href="about.html" class="nav-link">Giới Thiệu</a></li>
+                    <li><a href="category.html" class="nav-link">Sản Phẩm</a></li>
+                    <li><a href="contact.html" class="nav-link">Liên Hệ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm trà..." class="search-input" id="searchInput">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <button class="cart-toggle" id="cartToggle">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="product-detail">
+                <div class="product-gallery">
+                    <img src="img/Trà oolong.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Trà Oolong" class="main-image">
+                </div>
+
+                <div class="product-details">
+                    <h1>Trà Oolong Sấy Lạnh</h1>
+                    <p class="product-meta">Hộp 100g — Bảo quản: nơi khô ráo, tránh ánh nắng trực tiếp</p>
+                    
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">(48 đánh giá)</span>
+                    </div>
+
+                    <p class="product-price-large">120.000₫</p>
+
+                    <p class="product-description">
+                        Trà Oolong được chọn lọc từ những búp trà tươi, sấy khô nhẹ nhàng để lưu giữ hương thơm tự nhiên và vị ngọt hậu. Mỗi tách trà mang đến sự thư giãn tuyệt vời với hương hoa thanh thoát.
+                    </p>
+
+                    <div class="product-options">
+                        <div class="quantity-selector">
+                            <label>Số Lượng:</label>
+                            <div class="quantity-input">
+                                <button class="qty-btn" id="decreaseQty">-</button>
+                                <input type="number" min="1" value="1" class="qty-field" id="quantity">
+                                <button class="qty-btn" id="increaseQty">+</button>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product="1">
+                            <i class="fas fa-shopping-cart"></i> Thêm vào giỏ
+                        </button>
+                    </div>
+
+                    <div class="product-info-box">
+                        <h3>Chi Tiết Sản Phẩm</h3>
+                        <ul>
+                            <li><strong>Loại trà:</strong> Oolong nguyên chất</li>
+                            <li><strong>Trọng lượng:</strong> 100g</li>
+                            <li><strong>Thành phần:</strong> 100% lá trà thiên nhiên</li>
+                            <li><strong>Bảo quản:</strong> Nơi khô ráo, tránh ánh nắng trực tiếp</li>
+                            <li><strong>Hạn sử dụng:</strong> 24 tháng từ ngày sản xuất</li>
+                        </ul>
+                    </div>
+
+                    <div class="product-info-box">
+                        <h3>Hướng Dẫn Pha Trà</h3>
+                        <ol>
+                            <li>Đun nước đến 75-85°C</li>
+                            <li>Cho lá trà vào tách (khoảng 2-3g cho một tách)</li>
+                            <li>Rót nước nóng và đợi 3-5 phút</li>
+                            <li>Thưởng thức hương vị đặc biệt của trà Oolong</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <section class="related-products">
+                <h2 class="section-title">Sản Phẩm Tương Tự</h2>
+                <div class="products-grid">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="img/trà xanh.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Trà Xanh">
+                        </div>
+                        <div class="product-info">
+                            <h3><a href="product_detail.html?id=2">Trà Xanh Sấy</a></h3>
+                            <p class="product-price">90.000₫</p>
+                            <button class="btn btn-secondary add-to-cart" data-product="2">
+                                <i class="fas fa-plus"></i> Thêm vào giỏ
+                            </button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="img/trà hoa cúc.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Trà Hoa Cúc">
+                        </div>
+                        <div class="product-info">
+                            <h3><a href="product_detail.html?id=3">Trà Hoa Cúc</a></h3>
+                            <p class="product-price">75.000₫</p>
+                            <button class="btn btn-secondary add-to-cart" data-product="3">
+                                <i class="fas fa-plus"></i> Thêm vào giỏ
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Về CK Tea</h4>
+                    <p>Chuyên cung cấp trà sấy khô chất lượng cao, giữ trọn hương vị tự nhiên và dưỡng chất cho sức khỏe gia đình bạn.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Kết Nhanh</h4>
+                    <ul>
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="category.html">Sản Phẩm</a></li>
+                        <li><a href="about.html">Giới Thiệu</a></li>
+                        <li><a href="contact.html">Liên Hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Thông Tin Liên Hệ</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Hà Nội, Việt Nam</p>
+                    <p><i class="fas fa-phone"></i> 0123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> hello@cktea.vn</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Theo Dõi Chúng Tôi</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CK Tea. Bảo lưu mọi quyền.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Giỏ Hàng</h2>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Giỏ hàng trống</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Tổng cộng:</span>
+                <span id="cartTotal">0₫</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Thanh Toán</button>
+        </div>
+    </div>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+
+	<div class="image-modal" id="imageModal">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <img class="modal-content" id="zoomedImage" alt="Ảnh phóng to">
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

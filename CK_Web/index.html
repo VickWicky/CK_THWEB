@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CK Tea - Trà Sấy Khô Tự Nhiên</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo">CK Tea</a>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link active">Trang Chủ</a></li>
+                    <li><a href="about.html" class="nav-link">Giới Thiệu</a></li>
+                    <li><a href="category.html" class="nav-link">Sản Phẩm</a></li>
+                    <li><a href="contact.html" class="nav-link">Liên Hệ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm trà..." class="search-input" id="searchInput">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <button class="cart-toggle" id="cartToggle">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="hero-content">
+                <h1>TRÀ SẤY KHÔ TỰ NHIÊN</h1>
+                <p>Hương vị nguyên chất từ những búp trà tươi, sấy khô nhẹ nhàng để lưu giữ dưỡng chất và mùi thơm tự nhiên.</p>
+                <a href="category.html" class="btn btn-primary">Khám Phá Sản Phẩm</a>
+            </div>
+            <div class="hero-image">
+                <img src="img/index.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=60" alt="Trà sấy khô">
+            </div>
+        </section>
+
+        <section class="best-sellers">
+            <div class="container">
+                <h2 class="section-title">Sản Phẩm Bán Chạy</h2>
+                <div class="products-grid">
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="img/Trà oolong.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Trà Oolong">
+                            <span class="badge">Bán chạy</span>
+                        </div>
+                        <div class="product-info">
+                            <h3><a href="product_detail.html?id=1">Trà Oolong Sấy Lạnh</a></h3>
+                            <p class="product-desc">Lá trà Oolong chất lượng cao, hương thơm đặc trưng</p>
+                            <p class="product-price">120.000₫</p>
+                            <button class="btn btn-secondary add-to-cart" data-product="1">
+                                <i class="fas fa-plus"></i> Thêm vào giỏ
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="img/trà xanh.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Trà Xanh">
+                            <span class="badge">Mới</span>
+                        </div>
+                        <div class="product-info">
+                            <h3><a href="product_detail.html?id=2">Trà Xanh Sấy</a></h3>
+                            <p class="product-desc">Trà xanh nguyên chất, giàu chất chống oxy hóa</p>
+                            <p class="product-price">90.000₫</p>
+                            <button class="btn btn-secondary add-to-cart" data-product="2">
+                                <i class="fas fa-plus"></i> Thêm vào giỏ
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="img/trà hoa cúc.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Trà Hoa Cúc">
+                        </div>
+                        <div class="product-info">
+                            <h3><a href="product_detail.html?id=3">Trà Hoa Cúc</a></h3>
+                            <p class="product-desc">Hoa cúc sấy khô, thanh mát và dễ chịu</p>
+                            <p class="product-price">75.000₫</p>
+                            <button class="btn btn-secondary add-to-cart" data-product="3">
+                                <i class="fas fa-plus"></i> Thêm vào giỏ
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="img/trà hương cam.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Trà Hương Cam">
+                        </div>
+                        <div class="product-info">
+                            <h3><a href="product_detail.html?id=4">Trà Hương Cam</a></h3>
+                            <p class="product-desc">Kết hợp trà và hương cam, tươi mát</p>
+                            <p class="product-price">85.000₫</p>
+                            <button class="btn btn-secondary add-to-cart" data-product="4">
+                                <i class="fas fa-plus"></i> Thêm vào giỏ
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose-us">
+            <div class="container">
+                <h2 class="section-title">Tại Sao Chọn CK Tea?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>100% Tự Nhiên</h3>
+                        <p>Không chứa hóa chất, tất cả đều từ thiên nhiên</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Chất Lượng Đảm Bảo</h3>
+                        <p>Kiểm tra kỹ lưỡng qua từng khâu sản xuất</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Giao Hàng Nhanh</h3>
+                        <p>Đóng gói cẩn thận và giao tận tay nhanh chóng</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Hỗ Trợ Khách Hàng</h3>
+                        <p>Luôn sẵn sàng giải đáp mọi thắc mắc của bạn</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Về CK Tea</h4>
+                    <p>Chuyên cung cấp trà sấy khô chất lượng cao, giữ trọn hương vị tự nhiên và dưỡng chất cho sức khỏe gia đình bạn.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Kết Nhanh</h4>
+                    <ul>
+                        <li><a href="index.html">Trang Chủ</a></li>
+                        <li><a href="category.html">Sản Phẩm</a></li>
+                        <li><a href="about.html">Giới Thiệu</a></li>
+                        <li><a href="contact.html">Liên Hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Thông Tin Liên Hệ</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Hà Nội, Việt Nam</p>
+                    <p><i class="fas fa-phone"></i> 0123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> hello@cktea.vn</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Theo Dõi Chúng Tôi</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CK Tea. Bảo lưu mọi quyền.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Giỏ Hàng</h2>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Giỏ hàng trống</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Tổng cộng:</span>
+                <span id="cartTotal">0₫</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Thanh Toán</button>
+        </div>
+    </div>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
